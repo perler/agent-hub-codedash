@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Tests the ☁ Upload panel (2026-11-14): the real openUploadPanel out of lib/upload.js with VS Code stubbed.
 //
-// What it pins down: a file posted from the webview lands in ~/transfer/<today>, the folder is created
+// What it pins down: a file posted from the webview lands in ~/upload/<today>, the folder is created
 // if missing, a second file with the same name becomes name-2.ext (never overwritten), and the webview
 // is told the saved path.
 //
@@ -24,7 +24,7 @@ const origLoad = Module._load;
 Module._load = function (req, ...rest) { return req === 'vscode' ? vscodeStub : origLoad.call(this, req, ...rest); };
 
 const { openUploadPanel, todayDir } = require('../lib/upload');
-assert.ok(todayDir().startsWith(path.join(tmp, 'transfer') + path.sep), 'today folder is under ~/transfer');
+assert.ok(todayDir().startsWith(path.join(tmp, 'upload') + path.sep), 'today folder is under ~/upload');
 assert.match(path.basename(todayDir()), /^\d{4}-\d{2}-\d{2}$/);
 
 openUploadPanel();

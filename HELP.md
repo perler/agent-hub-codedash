@@ -18,7 +18,7 @@ A queue button opens a checklist; tasks a live session is already working are le
 
 ⚡ Quick Session (title bar, beside refresh and help) starts a session straight away in a new ~/tasks/YYYY-MM-DD-HHMM folder: no prompt, no routing, for a question that belongs to no client or project. The folder takes the session's title once it ends.
 
-☁ Upload (title bar, beside ⚡) opens a small panel: click Choose files… or drop files anywhere on it, and they are saved to ~/transfer/YYYY-MM-DD (today's folder, the one #today points to). A name that already exists gets -2, -3 instead of being overwritten; the finished card says so per file and offers Copy paths, Upload more and Done.
+☁ Upload (title bar, beside ⚡) opens a small panel: click Choose files… or drop files anywhere on it, and they are saved to ~/upload/YYYY-MM-DD (today's folder, the one #today points to). A name that already exists gets -2, -3 instead of being overwritten; the finished card says so per file and offers Copy paths, Upload more and Done.
 
 Sessions started in the Claude app always open in ~; when the router sent one to a project, its row shows that folder name before the age, the tooltip says "Routed from the Claude app to <folder>", and the filter matches the folder. Resume still runs in the real start folder.
 
