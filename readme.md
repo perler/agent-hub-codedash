@@ -48,8 +48,8 @@ Go to Folder, the tab badges, Reveal Session Folder — needs nothing beyond Cla
 ## Installing on another workstation
 
 ```bash
-git clone https://github.com/perler/agent-hub.git
-cd agent-hub
+git clone https://github.com/perler/agent-hub-codedash.git
+cd agent-hub-codedash
 npm install -g @vscode/vsce      # once, if vsce is not already there
 vsce package
 code --install-extension agent-hub-*.vsix --force
