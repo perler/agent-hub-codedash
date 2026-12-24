@@ -4,3 +4,4 @@ node_modules/
 .vscode-test/
 .run-claude.sh
 HANDOFF.md
+.playwright-mcp/
